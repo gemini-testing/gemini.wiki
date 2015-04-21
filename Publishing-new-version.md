@@ -1,7 +1,7 @@
 1. Make sure `npm test` and `npm run lint` are passing without errors.
 2. Make sure all new features and APIs introduced in the release are documented.
 3. Increment version in `package.json`
-4. Add entry in `CHANGELOG.md`. Header of the entry should have format `## VERSION.NUMBER - YEAR-MONTH-DAY`. Each entry must be credited with github username of the feature author. Entries must be sorted in order:
+4. Add entry in `CHANGELOG.md`. Header of the entry should have format `## VERSION.NUMBER - YEAR-MONTH-DAY`. Each entry must be credited with github username of the patch author. Entries must be sorted in order:
     1. Potentially breaking changes
     2. New features
     3. Bugfixes
